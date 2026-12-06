@@ -12,5 +12,8 @@ end
 # Performance-booster for watching directories on Windows
 gem "wdm", "~> 0.1", :platforms => [:mingw, :x64_mingw, :mswin]
   
+# Ruby 3.4+ removed bigdecimal from default gems; liquid (via jekyll) requires it
+gem "bigdecimal"
+
 gemspec
 
